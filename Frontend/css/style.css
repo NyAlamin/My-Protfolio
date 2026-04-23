@@ -1,0 +1,260 @@
+/* ===============================
+   GLOBAL RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+
+.navbar {
+  background: rgba(15, 23, 42, 0.9) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #cbd5e1 !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #6366f1 !important;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+
+.hero-section {
+  padding: 100px 0;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-section span {
+  color: #6366f1;
+}
+
+.hero-section p {
+  color: #94a3b8;
+  margin-top: 15px;
+  max-width: 500px;
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+
+.btn-primary {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #10b981, #059669);
+  border: none;
+}
+
+.btn-outline-light:hover {
+  background: #6366f1;
+  border-color: #6366f1;
+}
+
+/* ===============================
+   CARDS
+================================= */
+
+.card {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+  
+}
+
+p {
+  color: rgb(0, 213, 255);
+}
+h5 {
+  color: #94a3b8;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* ===============================
+   SECTION TITLES
+================================= */
+
+section h2 {
+  font-weight: 600;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  display: block;
+  margin-top: 10px;
+}
+
+/* ===============================
+   FORMS
+================================= */
+
+.form-control {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.form-control:focus {
+  background-color: #0f172a;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.25);
+  color: #fff;
+}
+
+textarea.form-control {
+  resize: none;
+}
+
+/* ===============================
+   BLOG CARDS
+================================= */
+
+#postsContainer .card h5 {
+  font-weight: 600;
+}
+
+#postsContainer .card p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   ADMIN PANEL
+================================= */
+
+#adminPostsContainer .card {
+  border-left: 4px solid #6366f1;
+}
+
+#adminPostsContainer button {
+  margin-top: 10px;
+}
+
+
+/* ================= SOCIAL ICONS ================= */
+.social-icons {
+  margin-top: 30px;
+}
+
+.social-icons a {
+  display: inline-block;
+  color: white;
+  font-size: 32px;          /* 🔥 Bigger icons */
+  margin: 0 15px;           /* 🔥 Proper spacing */
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.social-icons a:hover {
+  color: #0d6efd;
+  transform: scale(1.2);    /* 🔥 Slight zoom */
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+footer {
+  margin-top: 80px;
+  padding: 30px 0;
+  background: rgba(2, 6, 23, 0.8);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+  color: #94a3b8;
+}
+
+/* ===============================
+   LINKS
+================================= */
+
+a {
+  color: #8b5cf6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section {
+    text-align: center;
+  }
+}
+
+/* ===============================
+   ANIMATION
+================================= */
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
